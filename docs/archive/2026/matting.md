@@ -1,8 +1,12 @@
 ## matting (2026)
-> 29 papers, [archive 2026](./README.md)
+> 33 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Nonlinear Dirac Neutrino Oscillations in Matter: Conserved Current, Effective Flavor Dynamics, and Trace Sensitivity**|Jianlong Lu et.al.|[2611.40345](http://arxiv.org/abs/2611.40345)|<span class="null">—</span>|
+|**2026-11-27**|**SnapMat: Native-Resolution Video Matting via Context-Guided Sparse Refinement**|Shijun Li et.al.|[2611.37667](http://arxiv.org/abs/2611.37667)|<span class="null">—</span>|
+|**2026-11-26**|**IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion**|Chia-Ming Lee et.al.|[2611.35956](http://arxiv.org/abs/2611.35956)|**[link](https://github.com/ming053l/IrisMix)**|
+|**2026-11-25**|**SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset**|Markus Karmann et.al.|[2611.35303](http://arxiv.org/abs/2611.35303)|**[link](https://github.com/mkarmann/synth-hair)**|
 |**2026-11-25**|**High-Fidelity Image Matting with Pixel-Space Diffusion Transformers**|Baihan Yang et.al.|[2611.34929](http://arxiv.org/abs/2611.34929)|**[link](https://github.com/White-YC/pixelmatte)**|
 |**2026-11-25**|**X-Matte: VAE-Free Pixel-Space Flow Matching for Single-Step Image Matting**|Zanyi Wang et.al.|[2611.33874](http://arxiv.org/abs/2611.33874)|<span class="null">—</span>|
 |**2026-11-24**|**TokenMatte: Unlocking T2V Diffusion Priors for Pixel-Native Video Matting**|Zanyi Wang et.al.|[2611.32675](http://arxiv.org/abs/2611.32675)|<span class="null">—</span>|

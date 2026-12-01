@@ -1,8 +1,18 @@
 ## relight (2026)
-> 26 papers, [archive 2026](./README.md)
+> 36 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-29**|**JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam**|Guillermo Figueroa-Araneda et.al.|[2611.39801](http://arxiv.org/abs/2611.39801)|<span class="null">—</span>|
+|**2026-11-29**|**Per-Light Reshading Learned from Single Images**|Kuan Sheng Chen et.al.|[2611.39225](http://arxiv.org/abs/2611.39225)|<span class="null">—</span>|
+|**2026-11-28**|**Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting**|Hailiang Lu et.al.|[2611.38587](http://arxiv.org/abs/2611.38587)|<span class="null">—</span>|
+|**2026-11-27**|**Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators**|Shen Ou-Yang et.al.|[2611.37825](http://arxiv.org/abs/2611.37825)|<span class="null">—</span>|
+|**2026-11-27**|**Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition**|Jihwan Woo et.al.|[2611.37510](http://arxiv.org/abs/2611.37510)|<span class="null">—</span>|
+|**2026-11-27**|**FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video**|Mohamed Ebbed et.al.|[2611.37461](http://arxiv.org/abs/2611.37461)|<span class="null">—</span>|
+|**2026-11-26**|**FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning**|Zhiyang Guo et.al.|[2611.35735](http://arxiv.org/abs/2611.35735)|<span class="null">—</span>|
+|**2026-11-25**|**Improving and Expanding Video Editing Capabilities Without Videos**|Ji Xie et.al.|[2611.34941](http://arxiv.org/abs/2611.34941)|**[link](https://github.com/HorizonWind2004/i2v-transfer)**|
+|**2026-11-25**|**LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies**|Yipengjing Sun et.al.|[2611.34940](http://arxiv.org/abs/2611.34940)|<span class="null">—</span>|
+|**2026-11-25**|**ReMeDi: Single-Image PBR Material Estimation via Reparameterization between Metal and Dielectric Hypotheses**|Fan Fei et.al.|[2611.34284](http://arxiv.org/abs/2611.34284)|<span class="null">—</span>|
 |**2026-11-24**|**PointX: Multi-View Consistent Intrinsics by Querying Surface Points**|Miguel Farinha et.al.|[2611.33157](http://arxiv.org/abs/2611.33157)|<span class="null">—</span>|
 |**2026-11-23**|**GRUN: Generalized Retinex Unfolding Network for Image Restoration**|Rihan Zhang et.al.|[2611.31690](http://arxiv.org/abs/2611.31690)|<span class="null">—</span>|
 |**2026-11-23**|**NNS-GS: Non-Local Neural Scattering for Relightable Gaussian Splatting**|Shiyu Liang et.al.|[2611.30351](http://arxiv.org/abs/2611.30351)|<span class="null">—</span>|

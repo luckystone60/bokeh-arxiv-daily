@@ -1,4 +1,4 @@
-## Updated on 2026.11.28
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,13 +18,23 @@
 
 |Year|DepthEstimation|bokeh|matting|relight|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[90](./docs/archive/2026/DepthEstimation.md)|[9](./docs/archive/2026/bokeh.md)|[29](./docs/archive/2026/matting.md)|[26](./docs/archive/2026/relight.md)|
+|[2026](./docs/archive/2026/README.md)|[100](./docs/archive/2026/DepthEstimation.md)|[10](./docs/archive/2026/bokeh.md)|[33](./docs/archive/2026/matting.md)|[36](./docs/archive/2026/relight.md)|
 |[2025](./docs/archive/2025/README.md)||[1](./docs/archive/2025/bokeh.md)|||
 
 ## DepthEstimation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**Anchor the Man, Move the Camera**|Yuntian Ke et.al.|[2611.41760](http://arxiv.org/abs/2611.41760)|null|
+|**2026-11-30**|**Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography**|Yanan Liu et.al.|[2611.41753](http://arxiv.org/abs/2611.41753)|**[link](https://github.com/lya19971103/Echo4DMesh)**|
+|**2026-11-30**|**No Trigger, No Clock: Calibrating Event-RGB Cameras for Dynamic 3D Geometry**|Wanqi Yuan et.al.|[2611.41686](http://arxiv.org/abs/2611.41686)|null|
+|**2026-11-30**|**PG-MCPM: Physics-Guided Multi-Carrier Phase Matching with Learned Depth for Single-Shot 3D Profilometry**|Rhys G. Evans et.al.|[2611.41609](http://arxiv.org/abs/2611.41609)|null|
+|**2026-11-30**|**Generative Models are Generalist Multi-Task Dense Predictors**|Yangyang Xu et.al.|[2611.41576](http://arxiv.org/abs/2611.41576)|null|
+|**2026-11-30**|**A Dataset and Benchmark for End-of-Life Desktop Disassembly**|Chang Liu et.al.|[2611.41449](http://arxiv.org/abs/2611.41449)|null|
+|**2026-11-30**|**IGGLoop: Instance-Grounded Gaussian Looped Transformer for Feed-Forward 4D Driving Scene Reconstruction**|Guanfeng Tang et.al.|[2611.41178](http://arxiv.org/abs/2611.41178)|null|
+|**2026-11-30**|**PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative**|Yakun Cui et.al.|[2611.40807](http://arxiv.org/abs/2611.40807)|null|
+|**2026-11-29**|**Selecting the Minimizer: Test-Time Depth Completion Beyond the Measured Pixels**|Yuhyun Kim et.al.|[2611.39837](http://arxiv.org/abs/2611.39837)|**[link](https://github.com/yuhyun00/selecting-the-minimizer-test-time-depth-completion)**|
+|**2026-11-29**|**DIAPASON: Quantization-Aware Self-Distillation for Classification and Dense Prediction on the GAP9 Microcontroller**|Eugenio Lomurno et.al.|[2611.39696](http://arxiv.org/abs/2611.39696)|null|
 |**2026-11-25**|**ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors**|Lingxiang Hu et.al.|[2611.34480](http://arxiv.org/abs/2611.34480)|null|
 |**2026-11-25**|**Plausible Is Not Proven: Testing Failure Explanations in Monocular Depth Estimation**|Zeeshan Ali et.al.|[2611.34393](http://arxiv.org/abs/2611.34393)|**[link](https://github.com/Md-Zeeshan-Ali/vision-error-observatory)**|
 |**2026-11-24**|**OrdiHand-GS: Ordinal-Guided Tracking and Hand-Refined Gaussian Avatars for Digital Signers**|Mingxuan Ma et.al.|[2611.33465](http://arxiv.org/abs/2611.33465)|null|
@@ -116,12 +126,13 @@
 |**2026-10-14**|**Remember, Revisit, Revise: Scaffold Memory for Long-Horizon 3D Geometry**|Soumick Sarker et.al.|[2610.19674](http://arxiv.org/abs/2610.19674)|null|
 |**2026-10-13**|**Benchmarking 3D Reconstruction for Under-Ice Robotic Perception in Arctic Environments**|Klára Orbán et.al.|[2610.19097](http://arxiv.org/abs/2610.19097)|null|
 
-<p align=right>(<a href=#updated-on-20261128>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## bokeh
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-29**|**RefocusCraft: Unified Video Refocusing via CoC-Guided State Transitions**|Jialiang Feng et.al.|[2611.39933](http://arxiv.org/abs/2611.39933)|null|
 |**2026-11-24**|**FlashReFocus: Interactive Image Refocusing in Seconds**|Ching-Heng Cheng et.al.|[2610.23297](http://arxiv.org/abs/2610.23297)|**[link](https://github.com/ming053l/FlashReFocus)**|
 |**2026-09-04**|**LensStyle: Learning the Optical Aesthetics for Controllable Stylized Lens Effect Rendering**|Yachuan Huang et.al.|[2609.04939](http://arxiv.org/abs/2609.04939)|null|
 |**2026-07-23**|**The RealDefocus Benchmark for Defocus Deblurring**|Tim Seizinger et.al.|[2607.21078](http://arxiv.org/abs/2607.21078)|**[link](https://github.com/TimSeizinger/RealDefocus-Benchmark)**|
@@ -133,12 +144,16 @@
 |**2026-05-25**|**Boosting Monocular Metric Depth Estimation via Bokeh Rendering**|Hangwei Zhang et.al.|[2512.12425](http://arxiv.org/abs/2512.12425)|**[link](https://github.com/fogradio/BokehDepth)**|
 |**2025-11-19**|**BokehFlow: Depth-Free Controllable Bokeh Rendering via Flow Matching**|Yachuan Huang et.al.|[2511.15066](http://arxiv.org/abs/2511.15066)|null|
 
-<p align=right>(<a href=#updated-on-20261128>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## matting
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**Nonlinear Dirac Neutrino Oscillations in Matter: Conserved Current, Effective Flavor Dynamics, and Trace Sensitivity**|Jianlong Lu et.al.|[2611.40345](http://arxiv.org/abs/2611.40345)|null|
+|**2026-11-27**|**SnapMat: Native-Resolution Video Matting via Context-Guided Sparse Refinement**|Shijun Li et.al.|[2611.37667](http://arxiv.org/abs/2611.37667)|null|
+|**2026-11-26**|**IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion**|Chia-Ming Lee et.al.|[2611.35956](http://arxiv.org/abs/2611.35956)|**[link](https://github.com/ming053l/IrisMix)**|
+|**2026-11-25**|**SynthHair: Leveraging MetaHumans for a High-Quality 4K Hair Matting Dataset**|Markus Karmann et.al.|[2611.35303](http://arxiv.org/abs/2611.35303)|**[link](https://github.com/mkarmann/synth-hair)**|
 |**2026-11-25**|**High-Fidelity Image Matting with Pixel-Space Diffusion Transformers**|Baihan Yang et.al.|[2611.34929](http://arxiv.org/abs/2611.34929)|**[link](https://github.com/White-YC/pixelmatte)**|
 |**2026-11-25**|**X-Matte: VAE-Free Pixel-Space Flow Matching for Single-Step Image Matting**|Zanyi Wang et.al.|[2611.33874](http://arxiv.org/abs/2611.33874)|null|
 |**2026-11-24**|**TokenMatte: Unlocking T2V Diffusion Priors for Pixel-Native Video Matting**|Zanyi Wang et.al.|[2611.32675](http://arxiv.org/abs/2611.32675)|null|
@@ -169,12 +184,22 @@
 |**2026-10-06**|**Scen-Opt: A Scenario Optimization Toolbox for Data-Driven Convex Programming**|Ben Wooding et.al.|[2610.07846](http://arxiv.org/abs/2610.07846)|**[link](https://github.com/Kiguli/Scen-Opt)**|
 |**2026-10-05**|**Schubert compactifications of matrix pencils**|Vincenzo Galgano et.al.|[2610.07164](http://arxiv.org/abs/2610.07164)|null|
 
-<p align=right>(<a href=#updated-on-20261128>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## relight
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-29**|**JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam**|Guillermo Figueroa-Araneda et.al.|[2611.39801](http://arxiv.org/abs/2611.39801)|null|
+|**2026-11-29**|**Per-Light Reshading Learned from Single Images**|Kuan Sheng Chen et.al.|[2611.39225](http://arxiv.org/abs/2611.39225)|null|
+|**2026-11-28**|**Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting**|Hailiang Lu et.al.|[2611.38587](http://arxiv.org/abs/2611.38587)|null|
+|**2026-11-27**|**Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators**|Shen Ou-Yang et.al.|[2611.37825](http://arxiv.org/abs/2611.37825)|null|
+|**2026-11-27**|**Albedo Drift: Measuring the Illumination-Dependent Error of Intrinsic Image Decomposition**|Jihwan Woo et.al.|[2611.37510](http://arxiv.org/abs/2611.37510)|null|
+|**2026-11-27**|**FlowSurf4D: Dynamic Surface Reconstruction with Dense Correspondences from Multi-View Video**|Mohamed Ebbed et.al.|[2611.37461](http://arxiv.org/abs/2611.37461)|null|
+|**2026-11-26**|**FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning**|Zhiyang Guo et.al.|[2611.35735](http://arxiv.org/abs/2611.35735)|null|
+|**2026-11-25**|**Improving and Expanding Video Editing Capabilities Without Videos**|Ji Xie et.al.|[2611.34941](http://arxiv.org/abs/2611.34941)|**[link](https://github.com/HorizonWind2004/i2v-transfer)**|
+|**2026-11-25**|**LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies**|Yipengjing Sun et.al.|[2611.34940](http://arxiv.org/abs/2611.34940)|null|
+|**2026-11-25**|**ReMeDi: Single-Image PBR Material Estimation via Reparameterization between Metal and Dielectric Hypotheses**|Fan Fei et.al.|[2611.34284](http://arxiv.org/abs/2611.34284)|null|
 |**2026-11-24**|**PointX: Multi-View Consistent Intrinsics by Querying Surface Points**|Miguel Farinha et.al.|[2611.33157](http://arxiv.org/abs/2611.33157)|null|
 |**2026-11-23**|**GRUN: Generalized Retinex Unfolding Network for Image Restoration**|Rihan Zhang et.al.|[2611.31690](http://arxiv.org/abs/2611.31690)|null|
 |**2026-11-23**|**NNS-GS: Non-Local Neural Scattering for Relightable Gaussian Splatting**|Shiyu Liang et.al.|[2611.30351](http://arxiv.org/abs/2611.30351)|null|
@@ -202,7 +227,7 @@
 |**2026-10-16**|**Stabilizing Illumination Conditioning in SSM-Based Low-Light Image Enhancement with Bottleneck Prompt Sidecars**|Wei Chen Ng et.al.|[2610.22958](http://arxiv.org/abs/2610.22958)|null|
 |**2026-10-15**|**SUPRA-TEX: 3D Generation with Super-Aligned Texture**|Chen Yang et.al.|[2610.22352](http://arxiv.org/abs/2610.22352)|**[link](https://github.com/Supra-3D/SUPRA-Tex)**|
 
-<p align=right>(<a href=#updated-on-20261128>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
