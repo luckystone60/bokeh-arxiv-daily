@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.01</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.04</p>
 
 <nav class="toc">
 <a href="#depthestimation">DepthEstimation</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|DepthEstimation|bokeh|matting|relight|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[100](./archive/2026/DepthEstimation.md)|[10](./archive/2026/bokeh.md)|[33](./archive/2026/matting.md)|[36](./archive/2026/relight.md)|
+|[2026](./archive/2026/README.md)|[100](./archive/2026/DepthEstimation.md)|[10](./archive/2026/bokeh.md)|[33](./archive/2026/matting.md)|[42](./archive/2026/relight.md)|
 |[2025](./archive/2025/README.md)||[1](./archive/2025/bokeh.md)|||
 
 <h2 id="depthestimation">DepthEstimation</h2>
@@ -184,6 +184,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization**|Runqi Meng et.al.|[2612.03474](http://arxiv.org/abs/2612.03474)|<span class="null">—</span>|
+|**2026-12-02**|**iPAD: Intrinsic Harmonization with Physically Anchored Diffusion for Realistic Image Compositing**|Chenxin Zheng et.al.|[2612.03423](http://arxiv.org/abs/2612.03423)|<span class="null">—</span>|
+|**2026-12-02**|**VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction**|Youchen Xie et.al.|[2612.03104](http://arxiv.org/abs/2612.03104)|<span class="null">—</span>|
+|**2026-12-01**|**HoliLight: Holistic Lighting Understanding, Estimation, and Editing**|Zitian Zhang et.al.|[2612.02776](http://arxiv.org/abs/2612.02776)|<span class="null">—</span>|
+|**2026-12-01**|**Reason2Relight: Relighting Gaussian Scenes with VLM Priors**|Jonathan Schmidt et.al.|[2612.02417](http://arxiv.org/abs/2612.02417)|<span class="null">—</span>|
+|**2026-12-01**|**SURaM: Simultaneous Urban and Radio Mapping with Commodity Smartphones**|Haifeng Jia et.al.|[2612.02258](http://arxiv.org/abs/2612.02258)|<span class="null">—</span>|
 |**2026-11-29**|**JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam**|Guillermo Figueroa-Araneda et.al.|[2611.39801](http://arxiv.org/abs/2611.39801)|<span class="null">—</span>|
 |**2026-11-29**|**Per-Light Reshading Learned from Single Images**|Kuan Sheng Chen et.al.|[2611.39225](http://arxiv.org/abs/2611.39225)|<span class="null">—</span>|
 |**2026-11-28**|**Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting**|Hailiang Lu et.al.|[2611.38587](http://arxiv.org/abs/2611.38587)|<span class="null">—</span>|
