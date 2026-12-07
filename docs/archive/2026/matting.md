@@ -1,8 +1,12 @@
 ## matting (2026)
-> 33 papers, [archive 2026](./README.md)
+> 37 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier**|Zihan Wang et.al.|[2612.07616](http://arxiv.org/abs/2612.07616)|**[link](https://github.com/Tencent-Hunyuan/Hyra-results)**|
+|**2026-12-03**|**PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost**|Tianyi Chen et.al.|[2612.05351](http://arxiv.org/abs/2612.05351)|<span class="null">—</span>|
+|**2026-12-01**|**Synthetic Triangulation Matting for Translucent Color-Key Assets**|Muting Wang et.al.|[2612.02063](http://arxiv.org/abs/2612.02063)|<span class="null">—</span>|
+|**2026-12-01**|**Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance**|Guanlin Shen et.al.|[2612.01532](http://arxiv.org/abs/2612.01532)|**[link](https://github.com/SerCharles/Mat-PMG)**|
 |**2026-11-30**|**Nonlinear Dirac Neutrino Oscillations in Matter: Conserved Current, Effective Flavor Dynamics, and Trace Sensitivity**|Jianlong Lu et.al.|[2611.40345](http://arxiv.org/abs/2611.40345)|<span class="null">—</span>|
 |**2026-11-27**|**SnapMat: Native-Resolution Video Matting via Context-Guided Sparse Refinement**|Shijun Li et.al.|[2611.37667](http://arxiv.org/abs/2611.37667)|<span class="null">—</span>|
 |**2026-11-26**|**IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion**|Chia-Ming Lee et.al.|[2611.35956](http://arxiv.org/abs/2611.35956)|**[link](https://github.com/ming053l/IrisMix)**|

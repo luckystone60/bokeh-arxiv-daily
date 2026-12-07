@@ -9,7 +9,7 @@
 |**2026-12-01**|**HoliLight: Holistic Lighting Understanding, Estimation, and Editing**|Zitian Zhang et.al.|[2612.02776](http://arxiv.org/abs/2612.02776)|<span class="null">—</span>|
 |**2026-12-01**|**Reason2Relight: Relighting Gaussian Scenes with VLM Priors**|Jonathan Schmidt et.al.|[2612.02417](http://arxiv.org/abs/2612.02417)|<span class="null">—</span>|
 |**2026-12-01**|**SURaM: Simultaneous Urban and Radio Mapping with Commodity Smartphones**|Haifeng Jia et.al.|[2612.02258](http://arxiv.org/abs/2612.02258)|<span class="null">—</span>|
-|**2026-11-29**|**JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam**|Guillermo Figueroa-Araneda et.al.|[2611.39801](http://arxiv.org/abs/2611.39801)|<span class="null">—</span>|
+|**2026-11-29**|**JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam**|Guillermo Figueroa-Araneda et.al.|[2611.39801](http://arxiv.org/abs/2611.39801)|**[link](https://github.com/mdmev/JADE)**|
 |**2026-11-29**|**Per-Light Reshading Learned from Single Images**|Kuan Sheng Chen et.al.|[2611.39225](http://arxiv.org/abs/2611.39225)|<span class="null">—</span>|
 |**2026-11-28**|**Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting**|Hailiang Lu et.al.|[2611.38587](http://arxiv.org/abs/2611.38587)|<span class="null">—</span>|
 |**2026-11-27**|**Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators**|Shen Ou-Yang et.al.|[2611.37825](http://arxiv.org/abs/2611.37825)|<span class="null">—</span>|

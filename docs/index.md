@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.04</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.07</p>
 
 <nav class="toc">
 <a href="#depthestimation">DepthEstimation</a>
@@ -18,13 +18,23 @@ layout: default
 
 |Year|DepthEstimation|bokeh|matting|relight|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[100](./archive/2026/DepthEstimation.md)|[10](./archive/2026/bokeh.md)|[33](./archive/2026/matting.md)|[42](./archive/2026/relight.md)|
+|[2026](./archive/2026/README.md)|[110](./archive/2026/DepthEstimation.md)|[10](./archive/2026/bokeh.md)|[37](./archive/2026/matting.md)|[42](./archive/2026/relight.md)|
 |[2025](./archive/2025/README.md)||[1](./archive/2025/bokeh.md)|||
 
 <h2 id="depthestimation">DepthEstimation</h2>
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Jaehyeok Kim et.al.|[2612.07983](http://arxiv.org/abs/2612.07983)|<span class="null">—</span>|
+|**2026-12-04**|**Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies**|Xuefeng Jiang et.al.|[2612.07812](http://arxiv.org/abs/2612.07812)|<span class="null">—</span>|
+|**2026-12-04**|**Towards a Procedural Gastrointestinal Tract Simulator for Surgical Autonomy**|Anmol Gupta et.al.|[2612.06937](http://arxiv.org/abs/2612.06937)|<span class="null">—</span>|
+|**2026-12-04**|**Visual Autoregressive Modeling Through Online Multi-Scale Preference Optimization for Low-Level Image Perception**|Ziqi Zhou et.al.|[2612.06785](http://arxiv.org/abs/2612.06785)|<span class="null">—</span>|
+|**2026-12-04**|**AffineUp: Rethinking Feature Upsampling through Supervision and Representation**|Yiming Ma et.al.|[2612.06770](http://arxiv.org/abs/2612.06770)|<span class="null">—</span>|
+|**2026-12-03**|**Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data**|Ramil Khafizov et.al.|[2612.06591](http://arxiv.org/abs/2612.06591)|<span class="null">—</span>|
+|**2026-12-03**|**X-Net: Generative Dense Correspondences for Ambiguity-Aware 6D Object Pose Distributions**|Sebastian Jung et.al.|[2612.05910](http://arxiv.org/abs/2612.05910)|<span class="null">—</span>|
+|**2026-12-03**|**Padding Picks a Corner: Understanding and Mitigating the Corner Sink in Hierarchical Vision Transformers**|Ziang Fu et.al.|[2612.05489](http://arxiv.org/abs/2612.05489)|<span class="null">—</span>|
+|**2026-12-04**|**FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding**|Zihang Li et.al.|[2612.05094](http://arxiv.org/abs/2612.05094)|**[link](https://github.com/idd-d/FoveaFocus)**|
+|**2026-12-03**|**Your 3D Tracker Can Do Better Without Retraining**|Seokyeong Lee et.al.|[2612.04828](http://arxiv.org/abs/2612.04828)|<span class="null">—</span>|
 |**2026-11-30**|**Anchor the Man, Move the Camera**|Yuntian Ke et.al.|[2611.41760](http://arxiv.org/abs/2611.41760)|<span class="null">—</span>|
 |**2026-11-30**|**Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography**|Yanan Liu et.al.|[2611.41753](http://arxiv.org/abs/2611.41753)|**[link](https://github.com/lya19971103/Echo4DMesh)**|
 |**2026-11-30**|**No Trigger, No Clock: Calibrating Event-RGB Cameras for Dynamic 3D Geometry**|Wanqi Yuan et.al.|[2611.41686](http://arxiv.org/abs/2611.41686)|<span class="null">—</span>|
@@ -146,6 +156,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier**|Zihan Wang et.al.|[2612.07616](http://arxiv.org/abs/2612.07616)|**[link](https://github.com/Tencent-Hunyuan/Hyra-results)**|
+|**2026-12-03**|**PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost**|Tianyi Chen et.al.|[2612.05351](http://arxiv.org/abs/2612.05351)|<span class="null">—</span>|
+|**2026-12-01**|**Synthetic Triangulation Matting for Translucent Color-Key Assets**|Muting Wang et.al.|[2612.02063](http://arxiv.org/abs/2612.02063)|<span class="null">—</span>|
+|**2026-12-01**|**Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance**|Guanlin Shen et.al.|[2612.01532](http://arxiv.org/abs/2612.01532)|**[link](https://github.com/SerCharles/Mat-PMG)**|
 |**2026-11-30**|**Nonlinear Dirac Neutrino Oscillations in Matter: Conserved Current, Effective Flavor Dynamics, and Trace Sensitivity**|Jianlong Lu et.al.|[2611.40345](http://arxiv.org/abs/2611.40345)|<span class="null">—</span>|
 |**2026-11-27**|**SnapMat: Native-Resolution Video Matting via Context-Guided Sparse Refinement**|Shijun Li et.al.|[2611.37667](http://arxiv.org/abs/2611.37667)|<span class="null">—</span>|
 |**2026-11-26**|**IrisMix: Compositional Makeup Transfer and Editing with Layered Diffusion**|Chia-Ming Lee et.al.|[2611.35956](http://arxiv.org/abs/2611.35956)|**[link](https://github.com/ming053l/IrisMix)**|
@@ -190,7 +204,7 @@ layout: default
 |**2026-12-01**|**HoliLight: Holistic Lighting Understanding, Estimation, and Editing**|Zitian Zhang et.al.|[2612.02776](http://arxiv.org/abs/2612.02776)|<span class="null">—</span>|
 |**2026-12-01**|**Reason2Relight: Relighting Gaussian Scenes with VLM Priors**|Jonathan Schmidt et.al.|[2612.02417](http://arxiv.org/abs/2612.02417)|<span class="null">—</span>|
 |**2026-12-01**|**SURaM: Simultaneous Urban and Radio Mapping with Commodity Smartphones**|Haifeng Jia et.al.|[2612.02258](http://arxiv.org/abs/2612.02258)|<span class="null">—</span>|
-|**2026-11-29**|**JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam**|Guillermo Figueroa-Araneda et.al.|[2611.39801](http://arxiv.org/abs/2611.39801)|<span class="null">—</span>|
+|**2026-11-29**|**JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam**|Guillermo Figueroa-Araneda et.al.|[2611.39801](http://arxiv.org/abs/2611.39801)|**[link](https://github.com/mdmev/JADE)**|
 |**2026-11-29**|**Per-Light Reshading Learned from Single Images**|Kuan Sheng Chen et.al.|[2611.39225](http://arxiv.org/abs/2611.39225)|<span class="null">—</span>|
 |**2026-11-28**|**Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting**|Hailiang Lu et.al.|[2611.38587](http://arxiv.org/abs/2611.38587)|<span class="null">—</span>|
 |**2026-11-27**|**Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators**|Shen Ou-Yang et.al.|[2611.37825](http://arxiv.org/abs/2611.37825)|<span class="null">—</span>|

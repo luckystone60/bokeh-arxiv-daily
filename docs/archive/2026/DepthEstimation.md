@@ -1,8 +1,18 @@
 ## DepthEstimation (2026)
-> 100 papers, [archive 2026](./README.md)
+> 110 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Jaehyeok Kim et.al.|[2612.07983](http://arxiv.org/abs/2612.07983)|<span class="null">—</span>|
+|**2026-12-04**|**Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies**|Xuefeng Jiang et.al.|[2612.07812](http://arxiv.org/abs/2612.07812)|<span class="null">—</span>|
+|**2026-12-04**|**Towards a Procedural Gastrointestinal Tract Simulator for Surgical Autonomy**|Anmol Gupta et.al.|[2612.06937](http://arxiv.org/abs/2612.06937)|<span class="null">—</span>|
+|**2026-12-04**|**Visual Autoregressive Modeling Through Online Multi-Scale Preference Optimization for Low-Level Image Perception**|Ziqi Zhou et.al.|[2612.06785](http://arxiv.org/abs/2612.06785)|<span class="null">—</span>|
+|**2026-12-04**|**AffineUp: Rethinking Feature Upsampling through Supervision and Representation**|Yiming Ma et.al.|[2612.06770](http://arxiv.org/abs/2612.06770)|<span class="null">—</span>|
+|**2026-12-03**|**Robust3R: Feed-Forward 3D Reconstruction from Unreliable Multimodal Data**|Ramil Khafizov et.al.|[2612.06591](http://arxiv.org/abs/2612.06591)|<span class="null">—</span>|
+|**2026-12-03**|**X-Net: Generative Dense Correspondences for Ambiguity-Aware 6D Object Pose Distributions**|Sebastian Jung et.al.|[2612.05910](http://arxiv.org/abs/2612.05910)|<span class="null">—</span>|
+|**2026-12-03**|**Padding Picks a Corner: Understanding and Mitigating the Corner Sink in Hierarchical Vision Transformers**|Ziang Fu et.al.|[2612.05489](http://arxiv.org/abs/2612.05489)|<span class="null">—</span>|
+|**2026-12-04**|**FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding**|Zihang Li et.al.|[2612.05094](http://arxiv.org/abs/2612.05094)|**[link](https://github.com/idd-d/FoveaFocus)**|
+|**2026-12-03**|**Your 3D Tracker Can Do Better Without Retraining**|Seokyeong Lee et.al.|[2612.04828](http://arxiv.org/abs/2612.04828)|<span class="null">—</span>|
 |**2026-11-30**|**Anchor the Man, Move the Camera**|Yuntian Ke et.al.|[2611.41760](http://arxiv.org/abs/2611.41760)|<span class="null">—</span>|
 |**2026-11-30**|**Echo4DMesh: Temporally Consistent 4D Cardiac Mesh Reconstruction from Sparse Echocardiography**|Yanan Liu et.al.|[2611.41753](http://arxiv.org/abs/2611.41753)|**[link](https://github.com/lya19971103/Echo4DMesh)**|
 |**2026-11-30**|**No Trigger, No Clock: Calibrating Event-RGB Cameras for Dynamic 3D Geometry**|Wanqi Yuan et.al.|[2611.41686](http://arxiv.org/abs/2611.41686)|<span class="null">—</span>|
