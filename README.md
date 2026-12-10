@@ -1,4 +1,4 @@
-## Updated on 2026.12.07
+## Updated on 2026.12.10
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,13 +18,23 @@
 
 |Year|DepthEstimation|bokeh|matting|relight|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[110](./docs/archive/2026/DepthEstimation.md)|[10](./docs/archive/2026/bokeh.md)|[37](./docs/archive/2026/matting.md)|[42](./docs/archive/2026/relight.md)|
+|[2026](./docs/archive/2026/README.md)|[120](./docs/archive/2026/DepthEstimation.md)|[10](./docs/archive/2026/bokeh.md)|[39](./docs/archive/2026/matting.md)|[44](./docs/archive/2026/relight.md)|
 |[2025](./docs/archive/2025/README.md)||[1](./docs/archive/2025/bokeh.md)|||
 
 ## DepthEstimation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**ContextDepth: Boosting Metric Depth Estimation via Richer Context**|Zeyu Xiao et.al.|[2612.15290](http://arxiv.org/abs/2612.15290)|**[link](https://github.com/Zeyu-Xiao/contextdepth)**|
+|**2026-12-09**|**MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens**|Kuei-Chun Wang et.al.|[2612.15131](http://arxiv.org/abs/2612.15131)|null|
+|**2026-12-09**|**SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation**|Xukun Qin et.al.|[2612.14607](http://arxiv.org/abs/2612.14607)|**[link](https://github.com/xkqin/SpatialRT)**|
+|**2026-12-09**|**Morph-VTON: Morphology-aware Virtual Try-on for Individualized Garment Adaptation**|Tongze Wang et.al.|[2612.14561](http://arxiv.org/abs/2612.14561)|**[link](https://github.com/JingVIPLab/Morph-VTON)**|
+|**2026-12-09**|**WOLF: Monocular Visual-Wheel Odometry with SE(3)-Lifted Wheel Motion using Foundation Model-based Ground Surface Estimation**|Hyunho Song et.al.|[2612.14306](http://arxiv.org/abs/2612.14306)|**[link](https://github.com/Hyunho111/WOLF)**|
+|**2026-12-09**|**RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models**|Tianbo Liu et.al.|[2612.14208](http://arxiv.org/abs/2612.14208)|null|
+|**2026-12-08**|**RayMem: Ray-Indexed Memory for Consistent Video World Models**|Leyan Chen et.al.|[2612.13043](http://arxiv.org/abs/2612.13043)|null|
+|**2026-12-08**|**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**|Bihui Yin et.al.|[2612.12606](http://arxiv.org/abs/2612.12606)|null|
+|**2026-12-08**|**DriveMoT: A Mixture of Transformers with Plug-in Visual Experts for Driving World Action Modeling**|Jiaming Liu et.al.|[2612.12541](http://arxiv.org/abs/2612.12541)|null|
+|**2026-12-07**|**Defocus-Informed Monocular Metric Depth Estimation with a Large-Scale Light-Field Dataset**|Bhuvanesh Murali et.al.|[2612.12140](http://arxiv.org/abs/2612.12140)|null|
 |**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Jaehyeok Kim et.al.|[2612.07983](http://arxiv.org/abs/2612.07983)|null|
 |**2026-12-04**|**Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies**|Xuefeng Jiang et.al.|[2612.07812](http://arxiv.org/abs/2612.07812)|null|
 |**2026-12-04**|**Towards a Procedural Gastrointestinal Tract Simulator for Surgical Autonomy**|Anmol Gupta et.al.|[2612.06937](http://arxiv.org/abs/2612.06937)|null|
@@ -136,7 +146,7 @@
 |**2026-10-14**|**Remember, Revisit, Revise: Scaffold Memory for Long-Horizon 3D Geometry**|Soumick Sarker et.al.|[2610.19674](http://arxiv.org/abs/2610.19674)|null|
 |**2026-10-13**|**Benchmarking 3D Reconstruction for Under-Ice Robotic Perception in Arctic Environments**|Klára Orbán et.al.|[2610.19097](http://arxiv.org/abs/2610.19097)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## bokeh
 
@@ -154,15 +164,17 @@
 |**2026-05-25**|**Boosting Monocular Metric Depth Estimation via Bokeh Rendering**|Hangwei Zhang et.al.|[2512.12425](http://arxiv.org/abs/2512.12425)|**[link](https://github.com/fogradio/BokehDepth)**|
 |**2025-11-19**|**BokehFlow: Depth-Free Controllable Bokeh Rendering via Flow Matching**|Yachuan Huang et.al.|[2511.15066](http://arxiv.org/abs/2511.15066)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## matting
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-08**|**2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling**|Gaocheng Zhang et.al.|[2612.13794](http://arxiv.org/abs/2612.13794)|**[link](https://github.com/chichengfengxue/GSSeg)**|
+|**2026-12-06**|**TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization**|Shiyu Fang et.al.|[2612.09675](http://arxiv.org/abs/2612.09675)|null|
 |**2026-12-04**|**HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier**|Zihan Wang et.al.|[2612.07616](http://arxiv.org/abs/2612.07616)|**[link](https://github.com/Tencent-Hunyuan/Hyra-results)**|
-|**2026-12-03**|**PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost**|Tianyi Chen et.al.|[2612.05351](http://arxiv.org/abs/2612.05351)|null|
-|**2026-12-01**|**Synthetic Triangulation Matting for Translucent Color-Key Assets**|Muting Wang et.al.|[2612.02063](http://arxiv.org/abs/2612.02063)|null|
+|**2026-12-05**|**PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost**|Tianyi Chen et.al.|[2612.05351](http://arxiv.org/abs/2612.05351)|null|
+|**2026-12-07**|**Synthetic Triangulation Matting for Translucent Color-Key Assets**|Muting Wang et.al.|[2612.02063](http://arxiv.org/abs/2612.02063)|**[link](https://github.com/miyang-ai/synthetic-triangulation-matting)**|
 |**2026-12-01**|**Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance**|Guanlin Shen et.al.|[2612.01532](http://arxiv.org/abs/2612.01532)|**[link](https://github.com/SerCharles/Mat-PMG)**|
 |**2026-11-30**|**Nonlinear Dirac Neutrino Oscillations in Matter: Conserved Current, Effective Flavor Dynamics, and Trace Sensitivity**|Jianlong Lu et.al.|[2611.40345](http://arxiv.org/abs/2611.40345)|null|
 |**2026-11-27**|**SnapMat: Native-Resolution Video Matting via Context-Guided Sparse Refinement**|Shijun Li et.al.|[2611.37667](http://arxiv.org/abs/2611.37667)|null|
@@ -198,14 +210,16 @@
 |**2026-10-06**|**Scen-Opt: A Scenario Optimization Toolbox for Data-Driven Convex Programming**|Ben Wooding et.al.|[2610.07846](http://arxiv.org/abs/2610.07846)|**[link](https://github.com/Kiguli/Scen-Opt)**|
 |**2026-10-05**|**Schubert compactifications of matrix pencils**|Vincenzo Galgano et.al.|[2610.07164](http://arxiv.org/abs/2610.07164)|null|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 ## relight
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Beyond Achromatic Pixels: Camera-Agnostic Color Constancy via Cross-Camera Color Mapping**|Shuwei Li et.al.|[2612.14336](http://arxiv.org/abs/2612.14336)|null|
+|**2026-12-08**|**AutoLight: Automating Scene Lighting from a Single Target Image**|Yunfan Zeng et.al.|[2612.12511](http://arxiv.org/abs/2612.12511)|null|
 |**2026-12-02**|**GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization**|Runqi Meng et.al.|[2612.03474](http://arxiv.org/abs/2612.03474)|null|
-|**2026-12-02**|**iPAD: Intrinsic Harmonization with Physically Anchored Diffusion for Realistic Image Compositing**|Chenxin Zheng et.al.|[2612.03423](http://arxiv.org/abs/2612.03423)|null|
+|**2026-12-07**|**iPAD: Intrinsic Harmonization with Physically Anchored Diffusion for Realistic Image Compositing**|Chenxin Zheng et.al.|[2612.03423](http://arxiv.org/abs/2612.03423)|null|
 |**2026-12-02**|**VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction**|Youchen Xie et.al.|[2612.03104](http://arxiv.org/abs/2612.03104)|null|
 |**2026-12-01**|**HoliLight: Holistic Lighting Understanding, Estimation, and Editing**|Zitian Zhang et.al.|[2612.02776](http://arxiv.org/abs/2612.02776)|null|
 |**2026-12-01**|**Reason2Relight: Relighting Gaussian Scenes with VLM Priors**|Jonathan Schmidt et.al.|[2612.02417](http://arxiv.org/abs/2612.02417)|null|
@@ -247,7 +261,7 @@
 |**2026-10-16**|**Stabilizing Illumination Conditioning in SSM-Based Low-Light Image Enhancement with Bottleneck Prompt Sidecars**|Wei Chen Ng et.al.|[2610.22958](http://arxiv.org/abs/2610.22958)|null|
 |**2026-10-15**|**SUPRA-TEX: 3D Generation with Super-Aligned Texture**|Chen Yang et.al.|[2610.22352](http://arxiv.org/abs/2610.22352)|**[link](https://github.com/Supra-3D/SUPRA-Tex)**|
 
-<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors

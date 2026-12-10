@@ -1,8 +1,18 @@
 ## DepthEstimation (2026)
-> 110 papers, [archive 2026](./README.md)
+> 120 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**ContextDepth: Boosting Metric Depth Estimation via Richer Context**|Zeyu Xiao et.al.|[2612.15290](http://arxiv.org/abs/2612.15290)|**[link](https://github.com/Zeyu-Xiao/contextdepth)**|
+|**2026-12-09**|**MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens**|Kuei-Chun Wang et.al.|[2612.15131](http://arxiv.org/abs/2612.15131)|<span class="null">—</span>|
+|**2026-12-09**|**SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation**|Xukun Qin et.al.|[2612.14607](http://arxiv.org/abs/2612.14607)|**[link](https://github.com/xkqin/SpatialRT)**|
+|**2026-12-09**|**Morph-VTON: Morphology-aware Virtual Try-on for Individualized Garment Adaptation**|Tongze Wang et.al.|[2612.14561](http://arxiv.org/abs/2612.14561)|**[link](https://github.com/JingVIPLab/Morph-VTON)**|
+|**2026-12-09**|**WOLF: Monocular Visual-Wheel Odometry with SE(3)-Lifted Wheel Motion using Foundation Model-based Ground Surface Estimation**|Hyunho Song et.al.|[2612.14306](http://arxiv.org/abs/2612.14306)|**[link](https://github.com/Hyunho111/WOLF)**|
+|**2026-12-09**|**RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models**|Tianbo Liu et.al.|[2612.14208](http://arxiv.org/abs/2612.14208)|<span class="null">—</span>|
+|**2026-12-08**|**RayMem: Ray-Indexed Memory for Consistent Video World Models**|Leyan Chen et.al.|[2612.13043](http://arxiv.org/abs/2612.13043)|<span class="null">—</span>|
+|**2026-12-08**|**Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs**|Bihui Yin et.al.|[2612.12606](http://arxiv.org/abs/2612.12606)|<span class="null">—</span>|
+|**2026-12-08**|**DriveMoT: A Mixture of Transformers with Plug-in Visual Experts for Driving World Action Modeling**|Jiaming Liu et.al.|[2612.12541](http://arxiv.org/abs/2612.12541)|<span class="null">—</span>|
+|**2026-12-07**|**Defocus-Informed Monocular Metric Depth Estimation with a Large-Scale Light-Field Dataset**|Bhuvanesh Murali et.al.|[2612.12140](http://arxiv.org/abs/2612.12140)|<span class="null">—</span>|
 |**2026-12-04**|**ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction**|Jaehyeok Kim et.al.|[2612.07983](http://arxiv.org/abs/2612.07983)|<span class="null">—</span>|
 |**2026-12-04**|**Rethinking Efficient Multi-view 3D Geometric Perception by Exploiting Pretrained Registers as Cross-frame Proxies**|Xuefeng Jiang et.al.|[2612.07812](http://arxiv.org/abs/2612.07812)|<span class="null">—</span>|
 |**2026-12-04**|**Towards a Procedural Gastrointestinal Tract Simulator for Surgical Autonomy**|Anmol Gupta et.al.|[2612.06937](http://arxiv.org/abs/2612.06937)|<span class="null">—</span>|

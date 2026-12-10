@@ -1,11 +1,13 @@
 ## matting (2026)
-> 37 papers, [archive 2026](./README.md)
+> 39 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling**|Gaocheng Zhang et.al.|[2612.13794](http://arxiv.org/abs/2612.13794)|**[link](https://github.com/chichengfengxue/GSSeg)**|
+|**2026-12-06**|**TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization**|Shiyu Fang et.al.|[2612.09675](http://arxiv.org/abs/2612.09675)|<span class="null">—</span>|
 |**2026-12-04**|**HyFF: Atomic Foundation Models on the Speed-Accuracy Frontier**|Zihan Wang et.al.|[2612.07616](http://arxiv.org/abs/2612.07616)|**[link](https://github.com/Tencent-Hunyuan/Hyra-results)**|
-|**2026-12-03**|**PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost**|Tianyi Chen et.al.|[2612.05351](http://arxiv.org/abs/2612.05351)|<span class="null">—</span>|
-|**2026-12-01**|**Synthetic Triangulation Matting for Translucent Color-Key Assets**|Muting Wang et.al.|[2612.02063](http://arxiv.org/abs/2612.02063)|<span class="null">—</span>|
+|**2026-12-05**|**PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost**|Tianyi Chen et.al.|[2612.05351](http://arxiv.org/abs/2612.05351)|<span class="null">—</span>|
+|**2026-12-07**|**Synthetic Triangulation Matting for Translucent Color-Key Assets**|Muting Wang et.al.|[2612.02063](http://arxiv.org/abs/2612.02063)|**[link](https://github.com/miyang-ai/synthetic-triangulation-matting)**|
 |**2026-12-01**|**Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance**|Guanlin Shen et.al.|[2612.01532](http://arxiv.org/abs/2612.01532)|**[link](https://github.com/SerCharles/Mat-PMG)**|
 |**2026-11-30**|**Nonlinear Dirac Neutrino Oscillations in Matter: Conserved Current, Effective Flavor Dynamics, and Trace Sensitivity**|Jianlong Lu et.al.|[2611.40345](http://arxiv.org/abs/2611.40345)|<span class="null">—</span>|
 |**2026-11-27**|**SnapMat: Native-Resolution Video Matting via Context-Guided Sparse Refinement**|Shijun Li et.al.|[2611.37667](http://arxiv.org/abs/2611.37667)|<span class="null">—</span>|

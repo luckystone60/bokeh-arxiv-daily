@@ -1,10 +1,12 @@
 ## relight (2026)
-> 42 papers, [archive 2026](./README.md)
+> 44 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-09**|**Beyond Achromatic Pixels: Camera-Agnostic Color Constancy via Cross-Camera Color Mapping**|Shuwei Li et.al.|[2612.14336](http://arxiv.org/abs/2612.14336)|<span class="null">—</span>|
+|**2026-12-08**|**AutoLight: Automating Scene Lighting from a Single Target Image**|Yunfan Zeng et.al.|[2612.12511](http://arxiv.org/abs/2612.12511)|<span class="null">—</span>|
 |**2026-12-02**|**GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization**|Runqi Meng et.al.|[2612.03474](http://arxiv.org/abs/2612.03474)|<span class="null">—</span>|
-|**2026-12-02**|**iPAD: Intrinsic Harmonization with Physically Anchored Diffusion for Realistic Image Compositing**|Chenxin Zheng et.al.|[2612.03423](http://arxiv.org/abs/2612.03423)|<span class="null">—</span>|
+|**2026-12-07**|**iPAD: Intrinsic Harmonization with Physically Anchored Diffusion for Realistic Image Compositing**|Chenxin Zheng et.al.|[2612.03423](http://arxiv.org/abs/2612.03423)|<span class="null">—</span>|
 |**2026-12-02**|**VFOM-GS: Volumetric Fourier Opacity Maps for Relightable Gaussian Smoke Reconstruction**|Youchen Xie et.al.|[2612.03104](http://arxiv.org/abs/2612.03104)|<span class="null">—</span>|
 |**2026-12-01**|**HoliLight: Holistic Lighting Understanding, Estimation, and Editing**|Zitian Zhang et.al.|[2612.02776](http://arxiv.org/abs/2612.02776)|<span class="null">—</span>|
 |**2026-12-01**|**Reason2Relight: Relighting Gaussian Scenes with VLM Priors**|Jonathan Schmidt et.al.|[2612.02417](http://arxiv.org/abs/2612.02417)|<span class="null">—</span>|
