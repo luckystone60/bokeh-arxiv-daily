@@ -1,11 +1,14 @@
 ## DepthEstimation (2026)
-> 120 papers, [archive 2026](./README.md)
+> 123 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|<span class="null">—</span>|
+|**2026-12-10**|**UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation**|Mohan Zhang et.al.|[2612.16974](http://arxiv.org/abs/2612.16974)|<span class="null">—</span>|
+|**2026-12-09**|**How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control**|A. H. Abdul Hafez et.al.|[2612.15817](http://arxiv.org/abs/2612.15817)|<span class="null">—</span>|
 |**2026-12-09**|**ContextDepth: Boosting Metric Depth Estimation via Richer Context**|Zeyu Xiao et.al.|[2612.15290](http://arxiv.org/abs/2612.15290)|**[link](https://github.com/Zeyu-Xiao/contextdepth)**|
 |**2026-12-09**|**MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens**|Kuei-Chun Wang et.al.|[2612.15131](http://arxiv.org/abs/2612.15131)|<span class="null">—</span>|
-|**2026-12-09**|**SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation**|Xukun Qin et.al.|[2612.14607](http://arxiv.org/abs/2612.14607)|**[link](https://github.com/xkqin/SpatialRT)**|
+|**2026-12-10**|**SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation**|Xukun Qin et.al.|[2612.14607](http://arxiv.org/abs/2612.14607)|**[link](https://github.com/xkqin/SpatialRT)**|
 |**2026-12-09**|**Morph-VTON: Morphology-aware Virtual Try-on for Individualized Garment Adaptation**|Tongze Wang et.al.|[2612.14561](http://arxiv.org/abs/2612.14561)|**[link](https://github.com/JingVIPLab/Morph-VTON)**|
 |**2026-12-09**|**WOLF: Monocular Visual-Wheel Odometry with SE(3)-Lifted Wheel Motion using Foundation Model-based Ground Surface Estimation**|Hyunho Song et.al.|[2612.14306](http://arxiv.org/abs/2612.14306)|**[link](https://github.com/Hyunho111/WOLF)**|
 |**2026-12-09**|**RGB Anchors, Event Updates: High-Rate Streaming Metric Depth with Geometry Foundation Models**|Tianbo Liu et.al.|[2612.14208](http://arxiv.org/abs/2612.14208)|<span class="null">—</span>|
