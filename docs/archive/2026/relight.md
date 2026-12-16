@@ -1,8 +1,12 @@
 ## relight (2026)
-> 45 papers, [archive 2026](./README.md)
+> 49 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations**|Yu Fan et.al.|[2612.24039](http://arxiv.org/abs/2612.24039)|<span class="null">—</span>|
+|**2026-12-15**|**Invers3R: Streaming Scene-scale Inverse Rendering**|Jinnyeong Kim et.al.|[2612.23760](http://arxiv.org/abs/2612.23760)|<span class="null">—</span>|
+|**2026-12-12**|**LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting**|Xuanwei Chang et.al.|[2612.19636](http://arxiv.org/abs/2612.19636)|<span class="null">—</span>|
+|**2026-12-11**|**EmbodiChain: Generative Simulation and Model Learning for Physical AI**|Yueci Deng et.al.|[2612.18550](http://arxiv.org/abs/2612.18550)|<span class="null">—</span>|
 |**2026-12-10**|**PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents**|Yuxuan Xue et.al.|[2612.17240](http://arxiv.org/abs/2612.17240)|<span class="null">—</span>|
 |**2026-12-09**|**Beyond Achromatic Pixels: Camera-Agnostic Color Constancy via Cross-Camera Color Mapping**|Shuwei Li et.al.|[2612.14336](http://arxiv.org/abs/2612.14336)|<span class="null">—</span>|
 |**2026-12-08**|**AutoLight: Automating Scene Lighting from a Single Target Image**|Yunfan Zeng et.al.|[2612.12511](http://arxiv.org/abs/2612.12511)|<span class="null">—</span>|
