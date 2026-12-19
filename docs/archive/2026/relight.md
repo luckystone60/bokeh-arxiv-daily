@@ -1,8 +1,12 @@
 ## relight (2026)
-> 49 papers, [archive 2026](./README.md)
+> 53 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**WiScout: A Radio-Visual Digital Twin for On-Site WiFi Deployment Planning**|Haifeng Jia et.al.|[2612.28046](http://arxiv.org/abs/2612.28046)|<span class="null">—</span>|
+|**2026-12-16**|**Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission**|Dae Yeol Lee et.al.|[2612.27441](http://arxiv.org/abs/2612.27441)|<span class="null">—</span>|
+|**2026-12-16**|**ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy**|Jiawei Zhang et.al.|[2612.25685](http://arxiv.org/abs/2612.25685)|<span class="null">—</span>|
+|**2026-12-15**|**View-Consistent 3D Material Editing with Physically Based Inverse Rendering**|Wen Cao et.al.|[2612.25265](http://arxiv.org/abs/2612.25265)|<span class="null">—</span>|
 |**2026-12-15**|**ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations**|Yu Fan et.al.|[2612.24039](http://arxiv.org/abs/2612.24039)|<span class="null">—</span>|
 |**2026-12-15**|**Invers3R: Streaming Scene-scale Inverse Rendering**|Jinnyeong Kim et.al.|[2612.23760](http://arxiv.org/abs/2612.23760)|<span class="null">—</span>|
 |**2026-12-12**|**LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting**|Xuanwei Chang et.al.|[2612.19636](http://arxiv.org/abs/2612.19636)|<span class="null">—</span>|

@@ -1,10 +1,10 @@
 ## Archive 2026
-> 222 papers
+> 241 papers
 
 |Keyword|Papers|
 |---|---|
-|[DepthEstimation](./DepthEstimation.md)|123|
+|[DepthEstimation](./DepthEstimation.md)|133|
 |[bokeh](./bokeh.md)|10|
-|[matting](./matting.md)|40|
-|[relight](./relight.md)|49|
+|[matting](./matting.md)|45|
+|[relight](./relight.md)|53|
 

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.16</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.19</p>
 
 <nav class="toc">
 <a href="#depthestimation">DepthEstimation</a>
@@ -18,13 +18,23 @@ layout: default
 
 |Year|DepthEstimation|bokeh|matting|relight|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[123](./archive/2026/DepthEstimation.md)|[10](./archive/2026/bokeh.md)|[40](./archive/2026/matting.md)|[49](./archive/2026/relight.md)|
+|[2026](./archive/2026/README.md)|[133](./archive/2026/DepthEstimation.md)|[10](./archive/2026/bokeh.md)|[45](./archive/2026/matting.md)|[53](./archive/2026/relight.md)|
 |[2025](./archive/2025/README.md)||[1](./archive/2025/bokeh.md)|||
 
 <h2 id="depthestimation">DepthEstimation</h2>
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching**|Israel Ben David et.al.|[2612.29130](http://arxiv.org/abs/2612.29130)|**[link](https://github.com/IsraelBenDavid/StereoGraft)**|
+|**2026-12-17**|**TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators**|Leonardo Pampaloni et.al.|[2612.29012](http://arxiv.org/abs/2612.29012)|**[link](https://github.com/Pampaj7/TETHER)**|
+|**2026-12-17**|**A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography**|Luca Mantuanoa et.al.|[2612.28392](http://arxiv.org/abs/2612.28392)|<span class="null">—</span>|
+|**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](http://arxiv.org/abs/2612.28099)|<span class="null">—</span>|
+|**2026-12-17**|**PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding**|Eunji Chon et.al.|[2612.27824](http://arxiv.org/abs/2612.27824)|<span class="null">—</span>|
+|**2026-12-16**|**TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning**|Zeyi Liu et.al.|[2612.26920](http://arxiv.org/abs/2612.26920)|<span class="null">—</span>|
+|**2026-12-16**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](http://arxiv.org/abs/2612.26485)|<span class="null">—</span>|
+|**2026-12-16**|**Beyond Token Counts: Efficient Video Encoding Across Tasks**|Michael Dorkenwald et.al.|[2612.26345](http://arxiv.org/abs/2612.26345)|<span class="null">—</span>|
+|**2026-12-16**|**SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception**|Jihed Dachraoui et.al.|[2612.26043](http://arxiv.org/abs/2612.26043)|<span class="null">—</span>|
+|**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|**[link](https://github.com/meharkhurana03/mapsplat)**|
 |**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|<span class="null">—</span>|
 |**2026-12-10**|**UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation**|Mohan Zhang et.al.|[2612.16974](http://arxiv.org/abs/2612.16974)|<span class="null">—</span>|
 |**2026-12-09**|**How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control**|A. H. Abdul Hafez et.al.|[2612.15817](http://arxiv.org/abs/2612.15817)|<span class="null">—</span>|
@@ -169,6 +179,11 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls**|Prakrut Patel et.al.|[2612.27925](http://arxiv.org/abs/2612.27925)|<span class="null">—</span>|
+|**2026-12-16**|**PressureFM: A Foundation Model for Pressure-Mat Human Understanding with Unified Pretraining**|Chentao Song et.al.|[2612.26064](http://arxiv.org/abs/2612.26064)|<span class="null">—</span>|
+|**2026-12-14**|**FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices**|Yaxuan Wang et.al.|[2612.22655](http://arxiv.org/abs/2612.22655)|<span class="null">—</span>|
+|**2026-12-08**|**Emptiness formation in the XXZ spin chain: a hydrodynamic solution**|Charles Jordan et.al.|[2612.19162](http://arxiv.org/abs/2612.19162)|<span class="null">—</span>|
+|**2026-12-11**|**DraftCAD-Bench: Every DrawingCounts inParametricCADGeneration**|Heng Meng et.al.|[2612.18046](http://arxiv.org/abs/2612.18046)|<span class="null">—</span>|
 |**2026-12-10**|**BRAVER: Animating RGB References into Reusable RGBA Videos**|Mingwei Li et.al.|[2612.16112](http://arxiv.org/abs/2612.16112)|<span class="null">—</span>|
 |**2026-12-08**|**2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling**|Gaocheng Zhang et.al.|[2612.13794](http://arxiv.org/abs/2612.13794)|**[link](https://github.com/chichengfengxue/GSSeg)**|
 |**2026-12-06**|**TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization**|Shiyu Fang et.al.|[2612.09675](http://arxiv.org/abs/2612.09675)|<span class="null">—</span>|
@@ -214,6 +229,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**WiScout: A Radio-Visual Digital Twin for On-Site WiFi Deployment Planning**|Haifeng Jia et.al.|[2612.28046](http://arxiv.org/abs/2612.28046)|<span class="null">—</span>|
+|**2026-12-16**|**Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission**|Dae Yeol Lee et.al.|[2612.27441](http://arxiv.org/abs/2612.27441)|<span class="null">—</span>|
+|**2026-12-16**|**ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy**|Jiawei Zhang et.al.|[2612.25685](http://arxiv.org/abs/2612.25685)|<span class="null">—</span>|
+|**2026-12-15**|**View-Consistent 3D Material Editing with Physically Based Inverse Rendering**|Wen Cao et.al.|[2612.25265](http://arxiv.org/abs/2612.25265)|<span class="null">—</span>|
 |**2026-12-15**|**ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations**|Yu Fan et.al.|[2612.24039](http://arxiv.org/abs/2612.24039)|<span class="null">—</span>|
 |**2026-12-15**|**Invers3R: Streaming Scene-scale Inverse Rendering**|Jinnyeong Kim et.al.|[2612.23760](http://arxiv.org/abs/2612.23760)|<span class="null">—</span>|
 |**2026-12-12**|**LapDiGS: Real-Time Anatomy-Consistent Laparoscopic Simulation via Video Diffusion and Relightable Gaussian Splatting**|Xuanwei Chang et.al.|[2612.19636](http://arxiv.org/abs/2612.19636)|<span class="null">—</span>|

@@ -1,8 +1,18 @@
 ## DepthEstimation (2026)
-> 123 papers, [archive 2026](./README.md)
+> 133 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching**|Israel Ben David et.al.|[2612.29130](http://arxiv.org/abs/2612.29130)|**[link](https://github.com/IsraelBenDavid/StereoGraft)**|
+|**2026-12-17**|**TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators**|Leonardo Pampaloni et.al.|[2612.29012](http://arxiv.org/abs/2612.29012)|**[link](https://github.com/Pampaj7/TETHER)**|
+|**2026-12-17**|**A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography**|Luca Mantuanoa et.al.|[2612.28392](http://arxiv.org/abs/2612.28392)|<span class="null">—</span>|
+|**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](http://arxiv.org/abs/2612.28099)|<span class="null">—</span>|
+|**2026-12-17**|**PanoViT: Applying Spherical Geometry to Vision Transformers for Efficient 360° Panoramic Understanding**|Eunji Chon et.al.|[2612.27824](http://arxiv.org/abs/2612.27824)|<span class="null">—</span>|
+|**2026-12-16**|**TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning**|Zeyi Liu et.al.|[2612.26920](http://arxiv.org/abs/2612.26920)|<span class="null">—</span>|
+|**2026-12-16**|**RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis**|Tao Wang et.al.|[2612.26485](http://arxiv.org/abs/2612.26485)|<span class="null">—</span>|
+|**2026-12-16**|**Beyond Token Counts: Efficient Video Encoding Across Tasks**|Michael Dorkenwald et.al.|[2612.26345](http://arxiv.org/abs/2612.26345)|<span class="null">—</span>|
+|**2026-12-16**|**SPECTRA: A Stereo Event Camera Driving Dataset for Multimodal Perception**|Jihed Dachraoui et.al.|[2612.26043](http://arxiv.org/abs/2612.26043)|<span class="null">—</span>|
+|**2026-12-15**|**MapSplat: Feed-Forward Geometry Beyond Visible Surfaces**|Mehar Khurana et.al.|[2612.25145](http://arxiv.org/abs/2612.25145)|**[link](https://github.com/meharkhurana03/mapsplat)**|
 |**2026-12-10**|**MAGE: Metric Agentic Geometry Estimation using Accidental Rulers**|Guangzhao He et.al.|[2612.17342](http://arxiv.org/abs/2612.17342)|<span class="null">—</span>|
 |**2026-12-10**|**UMT-DD: Reliability-Guided Heterogeneous Teacher Distillation for Nighttime Monocular Depth Estimation**|Mohan Zhang et.al.|[2612.16974](http://arxiv.org/abs/2612.16974)|<span class="null">—</span>|
 |**2026-12-09**|**How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control**|A. H. Abdul Hafez et.al.|[2612.15817](http://arxiv.org/abs/2612.15817)|<span class="null">—</span>|

@@ -1,8 +1,13 @@
 ## matting (2026)
-> 40 papers, [archive 2026](./README.md)
+> 45 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls**|Prakrut Patel et.al.|[2612.27925](http://arxiv.org/abs/2612.27925)|<span class="null">—</span>|
+|**2026-12-16**|**PressureFM: A Foundation Model for Pressure-Mat Human Understanding with Unified Pretraining**|Chentao Song et.al.|[2612.26064](http://arxiv.org/abs/2612.26064)|<span class="null">—</span>|
+|**2026-12-14**|**FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices**|Yaxuan Wang et.al.|[2612.22655](http://arxiv.org/abs/2612.22655)|<span class="null">—</span>|
+|**2026-12-08**|**Emptiness formation in the XXZ spin chain: a hydrodynamic solution**|Charles Jordan et.al.|[2612.19162](http://arxiv.org/abs/2612.19162)|<span class="null">—</span>|
+|**2026-12-11**|**DraftCAD-Bench: Every DrawingCounts inParametricCADGeneration**|Heng Meng et.al.|[2612.18046](http://arxiv.org/abs/2612.18046)|<span class="null">—</span>|
 |**2026-12-10**|**BRAVER: Animating RGB References into Reusable RGBA Videos**|Mingwei Li et.al.|[2612.16112](http://arxiv.org/abs/2612.16112)|<span class="null">—</span>|
 |**2026-12-08**|**2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling**|Gaocheng Zhang et.al.|[2612.13794](http://arxiv.org/abs/2612.13794)|**[link](https://github.com/chichengfengxue/GSSeg)**|
 |**2026-12-06**|**TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization**|Shiyu Fang et.al.|[2612.09675](http://arxiv.org/abs/2612.09675)|<span class="null">—</span>|
