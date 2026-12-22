@@ -1,8 +1,10 @@
 ## matting (2026)
-> 45 papers, [archive 2026](./README.md)
+> 47 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-20**|**A DNA biomechanics-based Raman platform tracks the dynamics of macrophage activation**|Valentina Mussi et.al.|[2612.33130](http://arxiv.org/abs/2612.33130)|<span class="null">—</span>|
+|**2026-12-18**|**Exponential growth of the vorticity maximum in axisymmetric Euler flows without swirl**|Khakim Egamberganov et.al.|[2612.31209](http://arxiv.org/abs/2612.31209)|<span class="null">—</span>|
 |**2026-12-17**|**TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls**|Prakrut Patel et.al.|[2612.27925](http://arxiv.org/abs/2612.27925)|<span class="null">—</span>|
 |**2026-12-16**|**PressureFM: A Foundation Model for Pressure-Mat Human Understanding with Unified Pretraining**|Chentao Song et.al.|[2612.26064](http://arxiv.org/abs/2612.26064)|<span class="null">—</span>|
 |**2026-12-14**|**FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices**|Yaxuan Wang et.al.|[2612.22655](http://arxiv.org/abs/2612.22655)|<span class="null">—</span>|

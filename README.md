@@ -1,4 +1,4 @@
-## Updated on 2026.12.19
+## Updated on 2026.12.22
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -18,7 +18,7 @@
 
 |Year|DepthEstimation|bokeh|matting|relight|
 |---|---|---|---|---|
-|[2026](./docs/archive/2026/README.md)|[133](./docs/archive/2026/DepthEstimation.md)|[10](./docs/archive/2026/bokeh.md)|[45](./docs/archive/2026/matting.md)|[53](./docs/archive/2026/relight.md)|
+|[2026](./docs/archive/2026/README.md)|[133](./docs/archive/2026/DepthEstimation.md)|[10](./docs/archive/2026/bokeh.md)|[47](./docs/archive/2026/matting.md)|[53](./docs/archive/2026/relight.md)|
 |[2025](./docs/archive/2025/README.md)||[1](./docs/archive/2025/bokeh.md)|||
 
 ## DepthEstimation
@@ -159,7 +159,7 @@
 |**2026-10-14**|**Remember, Revisit, Revise: Scaffold Memory for Long-Horizon 3D Geometry**|Soumick Sarker et.al.|[2610.19674](http://arxiv.org/abs/2610.19674)|null|
 |**2026-10-13**|**Benchmarking 3D Reconstruction for Under-Ice Robotic Perception in Arctic Environments**|Klára Orbán et.al.|[2610.19097](http://arxiv.org/abs/2610.19097)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## bokeh
 
@@ -169,20 +169,22 @@
 |**2026-11-24**|**FlashReFocus: Interactive Image Refocusing in Seconds**|Ching-Heng Cheng et.al.|[2610.23297](http://arxiv.org/abs/2610.23297)|**[link](https://github.com/ming053l/FlashReFocus)**|
 |**2026-09-04**|**LensStyle: Learning the Optical Aesthetics for Controllable Stylized Lens Effect Rendering**|Yachuan Huang et.al.|[2609.04939](http://arxiv.org/abs/2609.04939)|null|
 |**2026-07-23**|**The RealDefocus Benchmark for Defocus Deblurring**|Tim Seizinger et.al.|[2607.21078](http://arxiv.org/abs/2607.21078)|**[link](https://github.com/TimSeizinger/RealDefocus-Benchmark)**|
-|**2026-07-16**|**Detecting Rendering Bugs in Imperative Data Visualization Libraries via Equivalent Mutations**|Weiqi Lu et.al.|[2607.12363](http://arxiv.org/abs/2607.12363)|null|
+|**2026-12-20**|**VizDetour: Detecting Incorrect Plots via Endpoint-Preserving Mutations**|Weiqi Lu et.al.|[2607.12363](http://arxiv.org/abs/2607.12363)|null|
 |**2026-06-30**|**AnyBokeh: Physics-Guided Any-to-Any Bokeh Editing with Optical Fingerprint Transfer**|Xinyu Hou et.al.|[2606.31959](http://arxiv.org/abs/2606.31959)|**[link](https://github.com/itsmag11/AnyBokeh)**|
 |**2026-05-11**|**Towards Photorealistic and Efficient Bokeh Rendering via Diffusion Framework**|Linxiao Shi et.al.|[2605.07429](http://arxiv.org/abs/2605.07429)|**[link](https://github.com/vivoCameraResearch/MagicBokeh)**|
 |**2026-05-06**|**The First Controllable Bokeh Rendering Challenge at NTIRE 2026**|Tim Seizinger et.al.|[2605.05510](http://arxiv.org/abs/2605.05510)|null|
-|**2026-03-18**|**Generative Refocusing: Flexible Defocus Control from a Single Image**|Chun-Wei Tuan Mu et.al.|[2512.16923](http://arxiv.org/abs/2512.16923)|**[link](https://github.com/rayray9999/Genfocus)**|
+|**2026-12-20**|**Generative Refocusing: Flexible Defocus Control from a Single Image**|Chun-Wei Tuan Mu et.al.|[2512.16923](http://arxiv.org/abs/2512.16923)|**[link](https://github.com/rayray9999/Genfocus)**|
 |**2026-05-25**|**Boosting Monocular Metric Depth Estimation via Bokeh Rendering**|Hangwei Zhang et.al.|[2512.12425](http://arxiv.org/abs/2512.12425)|**[link](https://github.com/fogradio/BokehDepth)**|
 |**2025-11-19**|**BokehFlow: Depth-Free Controllable Bokeh Rendering via Flow Matching**|Yachuan Huang et.al.|[2511.15066](http://arxiv.org/abs/2511.15066)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## matting
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-20**|**A DNA biomechanics-based Raman platform tracks the dynamics of macrophage activation**|Valentina Mussi et.al.|[2612.33130](http://arxiv.org/abs/2612.33130)|null|
+|**2026-12-18**|**Exponential growth of the vorticity maximum in axisymmetric Euler flows without swirl**|Khakim Egamberganov et.al.|[2612.31209](http://arxiv.org/abs/2612.31209)|null|
 |**2026-12-17**|**TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls**|Prakrut Patel et.al.|[2612.27925](http://arxiv.org/abs/2612.27925)|null|
 |**2026-12-16**|**PressureFM: A Foundation Model for Pressure-Mat Human Understanding with Unified Pretraining**|Chentao Song et.al.|[2612.26064](http://arxiv.org/abs/2612.26064)|null|
 |**2026-12-14**|**FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices**|Yaxuan Wang et.al.|[2612.22655](http://arxiv.org/abs/2612.22655)|null|
@@ -229,7 +231,7 @@
 |**2026-10-06**|**Scen-Opt: A Scenario Optimization Toolbox for Data-Driven Convex Programming**|Ben Wooding et.al.|[2610.07846](http://arxiv.org/abs/2610.07846)|**[link](https://github.com/Kiguli/Scen-Opt)**|
 |**2026-10-05**|**Schubert compactifications of matrix pencils**|Vincenzo Galgano et.al.|[2610.07164](http://arxiv.org/abs/2610.07164)|null|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## relight
 
@@ -289,7 +291,7 @@
 |**2026-10-16**|**Stabilizing Illumination Conditioning in SSM-Based Low-Light Image Enhancement with Bottleneck Prompt Sidecars**|Wei Chen Ng et.al.|[2610.22958](http://arxiv.org/abs/2610.22958)|null|
 |**2026-10-15**|**SUPRA-TEX: 3D Generation with Super-Aligned Texture**|Chen Yang et.al.|[2610.22352](http://arxiv.org/abs/2610.22352)|**[link](https://github.com/Supra-3D/SUPRA-Tex)**|
 
-<p align=right>(<a href=#updated-on-20261219>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.19</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.22</p>
 
 <nav class="toc">
 <a href="#depthestimation">DepthEstimation</a>
@@ -18,7 +18,7 @@ layout: default
 
 |Year|DepthEstimation|bokeh|matting|relight|
 |---|---|---|---|---|
-|[2026](./archive/2026/README.md)|[133](./archive/2026/DepthEstimation.md)|[10](./archive/2026/bokeh.md)|[45](./archive/2026/matting.md)|[53](./archive/2026/relight.md)|
+|[2026](./archive/2026/README.md)|[133](./archive/2026/DepthEstimation.md)|[10](./archive/2026/bokeh.md)|[47](./archive/2026/matting.md)|[53](./archive/2026/relight.md)|
 |[2025](./archive/2025/README.md)||[1](./archive/2025/bokeh.md)|||
 
 <h2 id="depthestimation">DepthEstimation</h2>
@@ -167,11 +167,11 @@ layout: default
 |**2026-11-24**|**FlashReFocus: Interactive Image Refocusing in Seconds**|Ching-Heng Cheng et.al.|[2610.23297](http://arxiv.org/abs/2610.23297)|**[link](https://github.com/ming053l/FlashReFocus)**|
 |**2026-09-04**|**LensStyle: Learning the Optical Aesthetics for Controllable Stylized Lens Effect Rendering**|Yachuan Huang et.al.|[2609.04939](http://arxiv.org/abs/2609.04939)|<span class="null">—</span>|
 |**2026-07-23**|**The RealDefocus Benchmark for Defocus Deblurring**|Tim Seizinger et.al.|[2607.21078](http://arxiv.org/abs/2607.21078)|**[link](https://github.com/TimSeizinger/RealDefocus-Benchmark)**|
-|**2026-07-16**|**Detecting Rendering Bugs in Imperative Data Visualization Libraries via Equivalent Mutations**|Weiqi Lu et.al.|[2607.12363](http://arxiv.org/abs/2607.12363)|<span class="null">—</span>|
+|**2026-12-20**|**VizDetour: Detecting Incorrect Plots via Endpoint-Preserving Mutations**|Weiqi Lu et.al.|[2607.12363](http://arxiv.org/abs/2607.12363)|<span class="null">—</span>|
 |**2026-06-30**|**AnyBokeh: Physics-Guided Any-to-Any Bokeh Editing with Optical Fingerprint Transfer**|Xinyu Hou et.al.|[2606.31959](http://arxiv.org/abs/2606.31959)|**[link](https://github.com/itsmag11/AnyBokeh)**|
 |**2026-05-11**|**Towards Photorealistic and Efficient Bokeh Rendering via Diffusion Framework**|Linxiao Shi et.al.|[2605.07429](http://arxiv.org/abs/2605.07429)|**[link](https://github.com/vivoCameraResearch/MagicBokeh)**|
 |**2026-05-06**|**The First Controllable Bokeh Rendering Challenge at NTIRE 2026**|Tim Seizinger et.al.|[2605.05510](http://arxiv.org/abs/2605.05510)|<span class="null">—</span>|
-|**2026-03-18**|**Generative Refocusing: Flexible Defocus Control from a Single Image**|Chun-Wei Tuan Mu et.al.|[2512.16923](http://arxiv.org/abs/2512.16923)|**[link](https://github.com/rayray9999/Genfocus)**|
+|**2026-12-20**|**Generative Refocusing: Flexible Defocus Control from a Single Image**|Chun-Wei Tuan Mu et.al.|[2512.16923](http://arxiv.org/abs/2512.16923)|**[link](https://github.com/rayray9999/Genfocus)**|
 |**2026-05-25**|**Boosting Monocular Metric Depth Estimation via Bokeh Rendering**|Hangwei Zhang et.al.|[2512.12425](http://arxiv.org/abs/2512.12425)|**[link](https://github.com/fogradio/BokehDepth)**|
 |**2025-11-19**|**BokehFlow: Depth-Free Controllable Bokeh Rendering via Flow Matching**|Yachuan Huang et.al.|[2511.15066](http://arxiv.org/abs/2511.15066)|<span class="null">—</span>|
 
@@ -179,6 +179,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-20**|**A DNA biomechanics-based Raman platform tracks the dynamics of macrophage activation**|Valentina Mussi et.al.|[2612.33130](http://arxiv.org/abs/2612.33130)|<span class="null">—</span>|
+|**2026-12-18**|**Exponential growth of the vorticity maximum in axisymmetric Euler flows without swirl**|Khakim Egamberganov et.al.|[2612.31209](http://arxiv.org/abs/2612.31209)|<span class="null">—</span>|
 |**2026-12-17**|**TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls**|Prakrut Patel et.al.|[2612.27925](http://arxiv.org/abs/2612.27925)|<span class="null">—</span>|
 |**2026-12-16**|**PressureFM: A Foundation Model for Pressure-Mat Human Understanding with Unified Pretraining**|Chentao Song et.al.|[2612.26064](http://arxiv.org/abs/2612.26064)|<span class="null">—</span>|
 |**2026-12-14**|**FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices**|Yaxuan Wang et.al.|[2612.22655](http://arxiv.org/abs/2612.22655)|<span class="null">—</span>|
