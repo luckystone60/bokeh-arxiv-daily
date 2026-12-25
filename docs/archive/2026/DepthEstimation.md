@@ -1,8 +1,18 @@
 ## DepthEstimation (2026)
-> 133 papers, [archive 2026](./README.md)
+> 143 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Thermodynamics of Finite Systems with Arbitrary Dynamics**|Mingnan Ding et.al.|[2612.40877](http://arxiv.org/abs/2612.40877)|<span class="null">—</span>|
+|**2026-12-24**|**PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction**|Jing Ou et.al.|[2612.40650](http://arxiv.org/abs/2612.40650)|<span class="null">—</span>|
+|**2026-12-24**|**DeCoRF-Net: Depth Consistency Enhancement and Cross-Modal Residual Fusion for Small Object Detection in UAV Imagery**|Jinqi Bai et.al.|[2612.40617](http://arxiv.org/abs/2612.40617)|<span class="null">—</span>|
+|**2026-12-24**|**GeoLayerLast: Geometry-Guided Monocular Layer-Last Depth Estimation**|Jianbo Li et.al.|[2612.40445](http://arxiv.org/abs/2612.40445)|<span class="null">—</span>|
+|**2026-12-23**|**Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting**|Wenzhi Yao et.al.|[2612.38309](http://arxiv.org/abs/2612.38309)|<span class="null">—</span>|
+|**2026-12-23**|**Outlier Rejection for 3D Imaging Sonar via Isotonic Regression**|Jiayi Su et.al.|[2612.38246](http://arxiv.org/abs/2612.38246)|<span class="null">—</span>|
+|**2026-12-22**|**Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing**|Gal Fiebelman et.al.|[2612.37715](http://arxiv.org/abs/2612.37715)|<span class="null">—</span>|
+|**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|<span class="null">—</span>|
+|**2026-12-22**|**TopTree: Generating 3D Tree Models from Aerial Images**|Sarker Miraz Mahfuz et.al.|[2612.36617](http://arxiv.org/abs/2612.36617)|<span class="null">—</span>|
+|**2026-12-22**|**Geo-Omni: Global Context-Awareness for Geometrically Consistent Omnidirectional Stereo Matching**|Yuzhou Wang et.al.|[2612.36254](http://arxiv.org/abs/2612.36254)|<span class="null">—</span>|
 |**2026-12-17**|**StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching**|Israel Ben David et.al.|[2612.29130](http://arxiv.org/abs/2612.29130)|**[link](https://github.com/IsraelBenDavid/StereoGraft)**|
 |**2026-12-17**|**TETHER: Causal Plug-and-Play Refinement for Frozen Surgical Stereo Estimators**|Leonardo Pampaloni et.al.|[2612.29012](http://arxiv.org/abs/2612.29012)|**[link](https://github.com/Pampaj7/TETHER)**|
 |**2026-12-17**|**A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography**|Luca Mantuanoa et.al.|[2612.28392](http://arxiv.org/abs/2612.28392)|<span class="null">—</span>|

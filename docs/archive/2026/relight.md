@@ -1,8 +1,11 @@
 ## relight (2026)
-> 53 papers, [archive 2026](./README.md)
+> 56 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**Controllable Biophysical Human Faces**|Minghao Liu et.al.|[2612.40133](http://arxiv.org/abs/2612.40133)|<span class="null">—</span>|
+|**2026-12-23**|**S $^3$ C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes**|Kang Du et.al.|[2612.39461](http://arxiv.org/abs/2612.39461)|<span class="null">—</span>|
+|**2026-12-21**|**3DIS: Real-Time Hybrid Relighting via 3D Importance Sampling from 3DGS Scenes**|Jingjiao You et.al.|[2612.34372](http://arxiv.org/abs/2612.34372)|**[link](https://github.com/YouJ-SEU/3DIS)**|
 |**2026-12-17**|**WiScout: A Radio-Visual Digital Twin for On-Site WiFi Deployment Planning**|Haifeng Jia et.al.|[2612.28046](http://arxiv.org/abs/2612.28046)|<span class="null">—</span>|
 |**2026-12-16**|**Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission**|Dae Yeol Lee et.al.|[2612.27441](http://arxiv.org/abs/2612.27441)|<span class="null">—</span>|
 |**2026-12-16**|**ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy**|Jiawei Zhang et.al.|[2612.25685](http://arxiv.org/abs/2612.25685)|<span class="null">—</span>|
